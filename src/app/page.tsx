@@ -1,3 +1,5 @@
+import Counter from '@/components/Counter'
+
 export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center p-24">
@@ -16,6 +18,8 @@ export default function Home() {
               src/app/page.tsx
             </code>
           </p>
+
+          <Counter />
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             <a
