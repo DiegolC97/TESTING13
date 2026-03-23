@@ -6,7 +6,8 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'TESTEST',
-  description: 'A modern web application built with Next.js, TypeScript, and Tailwind CSS',
+  description:
+    'A modern web application built with Next.js, TypeScript, and Tailwind CSS',
 }
 
 export default function RootLayout({

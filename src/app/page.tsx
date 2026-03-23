@@ -3,13 +3,13 @@ export default function Home() {
     <main className="flex min-h-screen flex-col items-center justify-center p-24">
       <div className="z-10 w-full max-w-5xl items-center justify-between font-mono text-sm">
         <div className="flex flex-col items-center gap-8">
-          <h1 className="text-4xl font-bold text-center">
+          <h1 className="text-center text-4xl font-bold">
             Welcome to{' '}
             <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
               TESTEST
             </span>
           </h1>
-          
+
           <p className="text-center text-lg text-gray-600 dark:text-gray-400">
             Get started by editing{' '}
             <code className="rounded bg-gray-100 px-2 py-1 font-mono text-sm dark:bg-gray-800">
