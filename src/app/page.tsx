@@ -1,3 +1,5 @@
+import Counter from '@/components/Counter'
+
 export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center p-24">
@@ -9,7 +11,9 @@ export default function Home() {
               TESTEST
             </span>
           </h1>
-          
+
+          <Counter />
+
           <p className="text-center text-lg text-gray-600 dark:text-gray-400">
             Get started by editing{' '}
             <code className="rounded bg-gray-100 px-2 py-1 font-mono text-sm dark:bg-gray-800">
